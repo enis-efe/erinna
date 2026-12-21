@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Erinna</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>de</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Erinna trägt erkannte Termine und Fristen in deinen Kalender ein und zeigt dir deine bestehenden Termine.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Erinna trägt erkannte Termine und Fristen in deinen Kalender ein und zeigt dir deine bestehenden Termine.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Erinna zeigt dir die Erinnerungen, die sie auf deinem Mac aus Chats und Notizen erstellt hat.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Erinna übernimmt die Geburtstage aus deinen Kontakten und erinnert dich rechtzeitig daran.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Erinna merkt, wenn du in einem Supermarkt oder einer Drogerie bist, und erinnert dich dort an Sachen, die du besorgen wolltest.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Damit Erinna dich auch bei geschlossener App im Laden erinnern kann. Dein Standort bleibt auf dem iPhone und wird weder gespeichert noch verschickt.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Nur wenn du „Zuhören“ startest: Erinna hört mit und trägt Termine und Aufgaben ein, die du sagst. Audio wird nie gespeichert.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Erinna wandelt Gesprochenes direkt auf deinem iPhone in Text um, um Termine und Aufgaben zu erkennen.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Erinna liest neue Screenshots, z. B. von Chats, Briefen oder Tickets, und trägt erkannte Termine und Zusagen ein.</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>WhatsApp-Chat</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.zip-archive</string>
+				<string>com.pkware.zip-archive</string>
+				<string>public.plain-text</string>
+				<string>public.utf8-plain-text</string>
+			</array>
+		</dict>
+	</array>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<false/>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.efeg.erinna.refresh</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>location</string>
+		<string>audio</string>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>
